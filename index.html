@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ระบบแสดงผลงานนักเรียน</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>🎓 Student Gallery</h1>
+            <p>ระบบรวบรวมผลงานนักเรียนออนไลน์</p>
+        </header>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="พิมพ์ชื่อ, รหัสนักเรียน หรือ หมวดหมู่ เพื่อค้นหา...">
+        </div>
+
+        <div id="status" class="status">กำลังโหลดข้อมูล...</div>
+
+        <div id="galleryGrid" class="gallery-grid">
+            </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
